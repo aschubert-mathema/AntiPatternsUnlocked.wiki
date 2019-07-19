@@ -21,4 +21,4 @@ The link to all available badges that can be earned:
 
 ## Contributors
 The link to all contributors and their badge progress: 
-[Progress](https://github.com/apu-game/AntiPatternsUnlocked/wiki/Contributor-Progress)
+[Progress](https://github.com/apu-game/AntiPatternsUnlocked/wiki/User-Progress)
