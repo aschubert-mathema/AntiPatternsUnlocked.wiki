@@ -12,7 +12,7 @@ This is the workflow for this Antipatterns Unlocked Game:
 ### Reviewers
 1. Review the pull request
 2a. If not ok -> Reject and let user reiterate
-2b. Merge into user-created branch and award User with badge if applicable ([Badges](https://github.com/apu-game/AntiPatternsUnlocked/wiki/Achievements)|[User-Progress](https://github.com/apu-game/AntiPatternsUnlocked/wiki/User-Progress)
+2b. Merge into user-created branch and award User with badge if applicable ([Badges](https://github.com/apu-game/AntiPatternsUnlocked/wiki/Achievements)|[User-Progress](https://github.com/apu-game/AntiPatternsUnlocked/wiki/User-Progress))
 
 ## Badges
 The link to all available badges that can be earned:
