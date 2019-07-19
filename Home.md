@@ -1,5 +1,8 @@
 Welcome to the AntiPatternsUnlocked wiki!
 
+## Workflow and Game rules
+This is the workflow for this Antipatterns Unlocked Game
+
 ## Badges
 The link to all available badges that can be earned:
 [Badges](https://github.com/apu-game/AntiPatternsUnlocked/wiki/Achievements)
